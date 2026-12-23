@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="inss">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de INSS Progressivo (CLT, Autônomo 11%/20% e MEI) | INSS Claro</title>
+  <meta name="description" content="Calcule o desconto exato do INSS CLT faixa por faixa com alíquota efetiva e teto, ou simule a guia mensal de autônomo, facultativo e MEI (5%, 11% e 20%).">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ferramentasonline.site/inss/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/inss/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/inss/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/inss/visual.js?v=2.0.0" defer></script>
+  <script src="/inss/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "INSS Claro",
+    "url": "https://ferramentasonline.site/inss/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita do desconto progressivo do INSS CLT faixa por faixa e da contribuição mensal de autônomo, facultativo e MEI.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/inss/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.8-3.2 8-7.5 9.5-4.3-1.5-7.5-4.7-7.5-9.5V6L12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12.2l2.1 2.1 4-4.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>INSS Claro</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="https://ferramentasonline.site/">Todas as ferramentas</a>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <section class="intro">
+    <h1>INSS Claro</h1>
+    <p class="lead">Calcule o desconto progressivo do INSS CLT faixa por faixa (com alíquota efetiva e teto) ou simule guias de autônomo e MEI.</p>
+  </section>
+
+  <section class="bench" aria-label="Calculadora de INSS">
+    <div class="bench-mode">
+      <ct-segmented id="modo-seg" label="Modo de cálculo" value="clt">
+        <option value="clt">INSS CLT (progressivo)</option>
+        <option value="aut">Autônomo / MEI (GPS)</option>
+      </ct-segmented>
+    </div>
+
+    <div class="bench-grid">
+      <div class="bench-in">
+        <div id="panel-clt" class="fields">
+          <ct-field id="c-sal" label="Salário bruto mensal (R$)" value="4500" inputmode="decimal"></ct-field>
+        </div>
+
+        <div id="panel-aut" class="fields" hidden>
+          <ct-select id="a-plano" label="Plano de contribuição" value="20">
+            <option value="20">Normal — 20% (cód. 1007, do mínimo ao teto)</option>
+            <option value="11">Simplificado — 11% sobre o mínimo (cód. 1163)</option>
+            <option value="5">MEI / Baixa renda — 5% sobre o mínimo</option>
+          </ct-select>
+          <ct-field id="a-base" label="Salário-base desejado (plano 20%, R$)" value="3000" inputmode="decimal"></ct-field>
+        </div>
+
+        <div class="actions no-print">
+          <ct-button id="btn-copiar" variant="primary">Copiar resumo</ct-button>
+          <ct-button id="btn-limpar" variant="soft">Restaurar exemplo</ct-button>
+        </div>
+      </div>
+
+      <div class="bench-out" aria-live="polite">
+        <div class="hero-card">
+          <span class="kicker" id="res-kicker">Desconto mensal de INSS (CLT)</span>
+          <strong class="hero-val" id="res-hero">R$ 439,60</strong>
+          <p class="hero-sub" id="res-sub"></p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric"><span class="mk" id="m1-k">Alíquota efetiva real</span><strong class="mv" id="m1-v">9,77%</strong><span class="ms" id="m1-s"></span></div>
+          <div class="metric"><span class="mk" id="m2-k">Salário após INSS</span><strong class="mv" id="m2-v">R$ 4.060,40</strong><span class="ms" id="m2-s"></span></div>
+          <div class="metric"><span class="mk" id="m3-k">Total em 12 meses</span><strong class="mv" id="m3-v">R$ 5.275,20</strong><span class="ms" id="m3-s"></span></div>
+          <div class="metric"><span class="mk" id="m4-k">Teto do INSS vigente</span><strong class="mv" id="m4-v">R$ 8.157,41</strong><span class="ms" id="m4-s"></span></div>
+        </div>
+
+        <div class="fig-wrap">
+          <svg id="fig" role="img" aria-label="Gráfico de contribuição progressiva do INSS"></svg>
+        </div>
+        <p class="split-note" id="res-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guias" class="guides">
+    <h2>Guias práticos do INSS</h2>
+    <ul class="glist">
+      <li><a href="/inss/tabela-inss-aliquotas-progressivas-e-teto/"><strong>Tabela do INSS: faixas progressivas, alíquotas e teto</strong><span>Todas as 4 faixas oficiais (7,5% a 14%), valor máximo por faixa e teto de contribuição CLT.</span></a></li>
+      <li><a href="/inss/como-calcular-inss-clt-faixa-por-faixa/"><strong>Como calcular o INSS CLT faixa por faixa (passo a passo)</strong><span>Veja o cálculo detalhado com exemplos prontos de R$ 2.000, R$ 4.500 e acima do teto.</span></a></li>
+      <li><a href="/inss/inss-autonomo-11-ou-20-qual-plano-escolher/"><strong>INSS autônomo: plano de 11% ou 20%, qual escolher?</strong><span>Diferenças entre os códigos 1163, 1007 e 5% do MEI, valores mensais e impacto na aposentadoria.</span></a></li>
+      <li><a href="/inss/qual-e-o-teto-do-inss-e-como-funciona-a-aliquota-efetiva/"><strong>Qual é o teto do INSS e como funciona a alíquota efetiva?</strong><span>Por que quem ganha R$ 5.000 não paga 14% sobre tudo e o que acontece com dois empregos CLT.</span></a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="bottom no-print"><div class="wrap">
+  <div class="links">
+    <a href="https://ferramentasonline.site/salario/">Salário Claro</a>
+    <a href="https://ferramentasonline.site/irpf/">IRPF Claro</a>
+    <a href="https://ferramentasonline.site/mei/">MEI Claro</a>
+    <a href="https://ferramentasonline.site/fgts/">FGTS Claro</a>
+    <a href="https://ferramentasonline.site/">Ver todas as ferramentas</a>
+  </div>
+  <div class="fine"><span>INSS Claro — Simulador informativo client-side. Sem cadastro, sem envio de dados e sem armazenamento local.</span></div>
+</div></footer>
+</body>
+</html>
