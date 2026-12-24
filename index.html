@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de INSS Progressivo (CLT, Autônomo 11%/20% e MEI) | INSS Claro</title>
-  <meta name="description" content="Calcule o desconto exato do INSS CLT faixa por faixa com alíquota efetiva e teto, ou simule a guia mensal de autônomo, facultativo e MEI (5%, 11% e 20%).">
+  <title>Calculadora INSS: CLT, autônomo, facultativo e MEI</title>
+  <meta name="description" content="Calcule o desconto de INSS para CLT e simule contribuições de autônomo, facultativo e MEI. Veja as faixas e a alíquota efetiva.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://ferramentasonline.site/inss/"
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Kit Claro">
-  <meta property="og:title" content="Calculadora de INSS Progressivo (CLT, Autônomo 11%/20% e MEI) | INSS Claro">
-  <meta property="og:description" content="Calcule o desconto exato do INSS CLT faixa por faixa com alíquota efetiva e teto, ou simule a guia mensal de autônomo, facultativo e MEI (5%, 11% e 20%).">
+  <meta property="og:title" content="Calculadora INSS: CLT, autônomo, facultativo e MEI">
+  <meta property="og:description" content="Calcule o desconto de INSS para CLT e simule contribuições de autônomo, facultativo e MEI. Veja as faixas e a alíquota efetiva.">
   <meta property="og:url" content="https://ferramentasonline.site/inss/">  <meta name="twitter:title" content="Calculadora de INSS Progressivo (CLT, Autônomo 11%/20% e MEI) | INSS Claro">
   <meta name="twitter:description" content="Calcule o desconto exato do INSS CLT faixa por faixa com alíquota efetiva e teto, ou simule a guia mensal de autônomo, facultativo e MEI (5%, 11% e 20%).">>
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -21,7 +21,7 @@
   <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/inss/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/inss/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/inss/visual.js?v=2.0.0" defer></script>
@@ -46,6 +46,38 @@
   <meta property="og:image:alt" content="Calculadora de INSS Progressivo (CLT, Autônomo 11%/20% e MEI) — ferramenta online gratuita em ferramentasonline.site/inss/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/inss/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "A ferramenta calcula descontos de dois empregos CLT juntos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O campo CLT simula um salário bruto mensal por vez e não consolida vínculos simultâneos. Em caso de mais de um emprego, confira a soma das remunerações e as orientações oficiais para evitar retenção incorreta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O valor do MEI mostrado é o DAS completo ou apenas INSS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É a estimativa da contribuição previdenciária de 5% usada no simulador. O DAS pode reunir outros componentes conforme a atividade; confira o valor da guia no PGMEI ou Portal do Empreendedor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que o desconto CLT não é simplesmente 14% do salário inteiro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A contribuição é progressiva: cada faixa tem sua própria alíquota, aplicada somente à parcela correspondente. A ferramenta mostra a alíquota efetiva estimada para o salário informado."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -122,6 +154,14 @@
       <li><a href="/inss/inss-autonomo-11-ou-20-qual-plano-escolher/"><strong>INSS autônomo: plano de 11% ou 20%, qual escolher?</strong><span>Diferenças entre os códigos 1163, 1007 e 5% do MEI, valores mensais e impacto na aposentadoria.</span></a></li>
       <li><a href="/inss/qual-e-o-teto-do-inss-e-como-funciona-a-aliquota-efetiva/"><strong>Qual é o teto do INSS e como funciona a alíquota efetiva?</strong><span>Por que quem ganha R$ 5.000 não paga 14% sobre tudo e o que acontece com dois empregos CLT.</span></a></li>
     </ul>
+  </section>
+  <section class="sec kc-faq-sec no-print" id="faq" aria-labelledby="faq-t">
+    <h2 id="faq-t">Perguntas frequentes</h2>
+    <div class="kc-faq">
+      <details><summary>A ferramenta calcula descontos de dois empregos CLT juntos?</summary><p>Não. O campo CLT simula um salário bruto mensal por vez e não consolida vínculos simultâneos. Em caso de mais de um emprego, confira a soma das remunerações e as orientações oficiais para evitar retenção incorreta.</p></details>
+      <details><summary>O valor do MEI mostrado é o DAS completo ou apenas INSS?</summary><p>É a estimativa da contribuição previdenciária de 5% usada no simulador. O DAS pode reunir outros componentes conforme a atividade; confira o valor da guia no PGMEI ou Portal do Empreendedor.</p></details>
+      <details><summary>Por que o desconto CLT não é simplesmente 14% do salário inteiro?</summary><p>A contribuição é progressiva: cada faixa tem sua própria alíquota, aplicada somente à parcela correspondente. A ferramenta mostra a alíquota efetiva estimada para o salário informado.</p></details>
+    </div>
   </section>
 </main>
 
